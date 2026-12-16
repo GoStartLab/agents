@@ -1,0 +1,21 @@
+# Patches that GoStartLab keeps on top of fazer-ai/agents.
+#
+# The branch `gostartlab` is a fazer-ai release tag, the commit that adds this
+# file, and one commit per patch. The sync in GoStartLab/gostartlab-support
+# rebases it on the fazer-ai release it chooses and tags the result
+# `<fazer-ai tag>-gsl.<n>`.
+#
+# Rules:
+# - One commit per patch. Its subject is `subject` below.
+# - A migration of a patch that is also proposed to fazer-ai keeps the name of
+#   the fazer-ai pull request. Never change a migration of fazer-ai.
+# - Drop the patch when fazer-ai ships it. The sync reports the state of
+#   the pull requests below on each run.
+#
+# Entry:
+#   - id: short-name
+#     subject: 'feat: what the patch does'
+#     fazer_ai_pr: fazer-ai/agents#123
+#     notes: >
+#       Why we need it.
+patches: []
